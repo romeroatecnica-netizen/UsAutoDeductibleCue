@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UsAutoDeductibleCue — Car Insurance Deductible Break-Even Calculator</title>
+    <meta
+      name="description"
+      content="Compare $500 vs. $1,000 or $1,000 vs. $2,000 US auto insurance deductibles across Collision and Comprehensive coverage, 0/1/2 claims, 1–5 year horizon, and cash buffer check."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://usautodeductiblecue.bastelar.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://usautodeductiblecue.bastelar.com/" />
+    <link rel="alternate" hreflang="en" href="https://usautodeductiblecue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://usautodeductiblecue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://usautodeductiblecue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://usautodeductiblecue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://usautodeductiblecue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://usautodeductiblecue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://usautodeductiblecue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://usautodeductiblecue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://usautodeductiblecue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://usautodeductiblecue.bastelar.com/?lang=ja" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UsAutoDeductibleCue" />
+    <meta property="og:url" content="https://usautodeductiblecue.bastelar.com/" />
+    <meta property="og:title" content="UsAutoDeductibleCue — US Car Insurance Deductible Break-Even Simulator" />
+    <meta
+      property="og:description"
+      content="100% client-side US auto insurance deductible break-even calculator: Collision vs. Comprehensive, 0/1/2 covered claims over 1–5 years, cash reserve check, and A4 summary."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UsAutoDeductibleCue — Car Insurance Deductible Break-Even Calculator" />
+    <meta
+      name="twitter:description"
+      content="Calculate when raising your US car insurance deductible ($500 to $1,000 or $1,000 to $2,000) breaks even across 0, 1, or 2 claims."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="usauto-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "UsAutoDeductibleCue",
+            "url": "https://usautodeductiblecue.bastelar.com/",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "description": "100% client-side US car insurance deductible break-even simulator comparing low vs. high deductibles across Collision and Comprehensive coverage, 0/1/2 claims, and a 1-5 year horizon.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to calculate your US car insurance deductible break-even point",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Select coverage and deductible jump",
+                "text": "Choose Collision or Comprehensive coverage, your US state context, and compare a lower deductible such as $500 against a higher deductible such as $1,000 or $2,000."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Enter quoted premiums and 1-5 year horizon",
+                "text": "Input the annual or monthly premiums for both deductible options and pick a 1 to 5 year planning horizon."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Verify emergency cash buffer and claim scenarios",
+                "text": "Check whether your available cash reserve covers the higher deductible and inspect net cost outcomes across 0, 1, and 2 covered claims."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is it worth raising my car insurance deductible from $500 to $1,000?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Divide the $500 deductible increase by your annual premium savings. If you save $140 per year, the break-even time is 3.57 years (about 43 months) without a covered claim, assuming you hold $1,000 in cash reserve."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do Collision and Comprehensive deductibles differ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Collision covers impacts with another vehicle or object, while Comprehensive covers non-collision events like hail, deer or wildlife strikes, theft, fire, and falling objects. You can carry different deductibles on each."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

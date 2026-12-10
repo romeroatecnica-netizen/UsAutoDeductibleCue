@@ -1,0 +1,6 @@
+{
+  "name": "UsAutoDeductibleCue",
+  "description": "100% client-side US car insurance deductible break-even simulator (Collision vs. Comprehensive, 0/1/2 claims, 1-5 year horizon, cash buffer check, SVG chart, CSV/JSON export, and printable A4 summary).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
